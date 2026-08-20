@@ -1,0 +1,8 @@
+# Per-machine config written next to the script by the executor.
+*.json
+
+# Nothing unobfuscated is ever published from here. These patterns are a backstop
+# against a stray copy being committed by accident.
+*-src.lua
+*.src.luau
+tools/

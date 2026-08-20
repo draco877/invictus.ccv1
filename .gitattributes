@@ -1,0 +1,7 @@
+# Binary. Without this a clone with core.autocrlf=true rewrites bytes inside the PNG
+# and the image silently fails to load -- a missing backdrop with no obvious cause.
+*.png binary
+
+*.lua  text eol=lf
+*.luau text eol=lf
+*.md   text eol=lf
