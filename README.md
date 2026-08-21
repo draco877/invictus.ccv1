@@ -11,12 +11,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/draco877/invictus.ccv
 That one line is all anyone needs. The loader downloads the menu library and the script,
 caches them in the executor's workspace, and runs it.
 
-To force fresh copies instead of the cached ones:
-
-```lua
-getgenv().InvictusUpdate = true
-loadstring(game:HttpGet("https://raw.githubusercontent.com/draco877/invictus.ccv1/main/loader.luau"))()
-```
+It keeps itself up to date, so that same line always gives you the newest version.
 
 ## Controls
 
