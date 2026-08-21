@@ -5,7 +5,7 @@ ESP + silent aim for Prison Life.
 ## Use it
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/draco877/invictus.cc/main/loader.luau"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/draco877/invictus.ccv1/main/loader.luau"))()
 ```
 
 That one line is all anyone needs. The loader downloads the menu library and the script,
@@ -15,7 +15,7 @@ To force fresh copies instead of the cached ones:
 
 ```lua
 getgenv().InvictusUpdate = true
-loadstring(game:HttpGet("https://raw.githubusercontent.com/draco877/invictus.cc/main/loader.luau"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/draco877/invictus.ccv1/main/loader.luau"))()
 ```
 
 **The repository has to be public for that line to work for anyone else.**

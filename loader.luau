@@ -2,10 +2,10 @@
 --[[
     invictus -- remote loader
 
-        loadstring(game:HttpGet("https://raw.githubusercontent.com/draco877/invictus.cc/main/loader.luau"))()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/draco877/invictus.ccv1/main/loader.luau"))()
 
     Pulls the library and the script from GitHub, caches them in the executor's
-    workspace, and runs the build. Point draco877/invictus.cc below at your own repository.
+    workspace, and runs the build. Point Config.Owner and Config.Repo below at your own repository.
 
     Why this is not a one-liner: invictus.luau does not fetch anything itself --
     it reads invictusUI out of the workspace folder with readfile. So the loader's real
@@ -28,7 +28,7 @@
 
 local Config = {
     Owner  = "draco877",
-    Repo   = "invictus.cc",
+    Repo   = "invictus.ccv1",
     Branch = "main",
 
     -- Leave empty for a public repo or a secret gist. See the note above before
@@ -139,7 +139,7 @@ local function Ensure(Path)
     return true
 end
 
-if Config.Owner == "draco877" then
+if Config.Owner == "" or Config.Repo == "" then
     error("invictus loader: set Config.Owner and Config.Repo at the top of this file", 0)
 end
 
